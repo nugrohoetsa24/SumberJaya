@@ -1517,7 +1517,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         type="number" 
                         placeholder="Masukkan harga" 
                         required 
-                        min="0" 
+                        min="" 
                         value={formData.price ?? ''} 
                         onChange={e => setFormData({ ...formData, price: e.target.value === '' ? undefined : Number(e.target.value) })} 
                         className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md bg-white text-gray-900" 
