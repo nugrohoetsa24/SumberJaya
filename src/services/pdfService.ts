@@ -181,6 +181,7 @@ export const pdfService = {
         pageWidth - margin,
         29,
         { align: 'right' }
+      );
     };
 
     renderHeader();
