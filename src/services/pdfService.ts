@@ -167,11 +167,20 @@ export const pdfService = {
       doc.setFont('helvetica', 'normal');
       doc.setTextColor(180, 180, 180);
       doc.text(
-        `Dicetak: ${new Date().toLocaleDateString('id-ID')}`,
+        `Harga per tanggal: ${new Date().toLocaleDateString('id-ID')}`,
         pageWidth - margin,
         28,
         { align: 'right' }
       );
+       
+      doc.setFontSize(7.5);
+      doc.setFont('helvetica', 'italic');
+      doc.setTextColor(180, 180, 180);
+      doc.text(
+        'Harga sewaktu-waktu dapat berubah tanpa pemberitahuan',
+        pageWidth - margin,
+        29,
+        { align: 'right' }
     };
 
     renderHeader();
