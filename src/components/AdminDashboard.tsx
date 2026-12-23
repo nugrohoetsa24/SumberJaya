@@ -1515,7 +1515,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       <label className="block text-sm font-medium text-gray-700">Harga (Rp)</label>
                       <input 
                         type="number" 
-                        placeholder="0" 
+                        placeholder="Masukkan harga" 
                         required 
                         min="0" 
                         value={formData.price || 0} 
